@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
  * Función para enviar correo con Brevo API
  */
 function sendMailBrevo($to, $subject, $message) {
-    $apiKey = "";
+    $apiKey = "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"; // cambia por tu API Key
 
     $data = [
         "sender" => ["name" => "ALIDET", "email" => "sergio.quetzal.j.t@gmail.com"], // cambiar por remitente verificado
