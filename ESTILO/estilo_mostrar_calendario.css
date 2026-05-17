@@ -1,0 +1,148 @@
+/* ================== RESET BÁSICO ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================== ENCABEZADO ================== */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+/* LINEA QUE SE ENCUENTRA DESPUES DEL H1 "REGISTRO DE EVENTOS DEL SISTEMA"*/
+h1:after {
+    content: '';
+    display: block;
+    width: 70%;
+    height: 5px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    position: absolute;
+    bottom: 0;
+    left: 15%;
+    top: 110%;
+    border-radius: 2px;
+}
+
+/* ================== CONTENEDOR PRINCIPAL ================== */
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* ================== CALENDARIO ================== */
+#calendar {
+    border-radius: 10px;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 10px;
+}
+
+.fc-event {
+    border-radius: 5px !important;
+    font-size: 15px;
+    padding: 3px 5px;
+}
+
+/* ================== FORMULARIO LATERAL ================== */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1rem;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-body {
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+#schedule-form .form-control {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+}
+
+#schedule-form .form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* ================== BOTONES ================== */
+.btn-primary, .btn-secondary, .btn-danger {
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-weight: 500;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-primary:hover, .btn-secondary:hover, .btn-danger:hover {
+    opacity: 0.9;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+
+/* ================== MODAL DE EVENTO ================== */
+.modal-content {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.modal-body dt {
+    font-weight: bold;
+    color: #555;
+}
+
+.modal-body dd {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* ================== PIE DE PÁGINA ================== */
+.card-footer {
+    background-color: #f4f4f4;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ================== RESPONSIVO ================== */
+@media (max-width: 992px) {
+    #calendar {
+        font-size: 12px;
+    }
+    .card {
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 2rem;
+    }
+    #calendar {
+        padding: 5px;
+    }
+}

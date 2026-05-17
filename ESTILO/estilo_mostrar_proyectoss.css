@@ -1,0 +1,93 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px; /* Reducido para un aspecto más compacto */
+    position: relative;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 80%; /* Ajustado para un aspecto más equilibrado */
+    height: 3px;
+    background-color: #3498db;
+    position: absolute;
+    bottom: -15px; /* Movido ligeramente hacia arriba para un mejor alineamiento */
+    left: 10%; /* Ajustado para centrar mejor la línea */
+}
+
+/* Contenedor de proyectos */
+.contenedor-proyectos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around; /* Distribución equitativa de los proyectos */
+    gap: 20px; /* Espacio entre los proyectos */
+}
+
+/* Estilos para cada proyecto */
+.proyecto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 340px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los elementos horizontalmente */
+}
+
+/* Imagen del proyecto */
+
+
+.imagen-proyecto img {
+    width: 315px;
+    height: 280px; /* Altura fija para todas las imágenes */
+    border-radius: 10px;
+    object-fit: cover; /* Ajusta la imagen dentro del contenedor manteniendo su relación de aspecto */
+}
+
+/* Detalles del proyecto */
+.detalle-proyecto {
+    width: 100%;
+    padding-top: 20px; /* Espacio entre la imagen y los detalles */
+    text-align: center; /* Centrado del texto */
+}
+
+.valor-detalle-proyecto {
+    font-size: 18px;
+    color: #555; /* Color de texto más oscuro para una mejor legibilidad */
+    margin-top: 10px; /* Espacio entre los detalles */
+}
+
+/* Estilos para el buscador */
+#buscar {
+    width: 60%; /* Ajustado para un aspecto más equilibrado */
+    padding: 15px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 25px; /* Bordes más redondeados */
+    margin: 20px auto; /* Ajustado para centrar verticalmente */
+    display: block;
+    transition: box-shadow 0.3s; /* Transición suave para el efecto de sombra */
+}
+
+#buscar::placeholder {
+    color: #aaa;
+}
+
+#buscar:focus {
+    outline: none; /* Eliminar el contorno al enfocar */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Efecto de sombra al enfocar */
+}

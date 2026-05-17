@@ -1,0 +1,212 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #004a35;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"], textarea, input[type="date"], input[type="time"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.12);
+    background-color: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="submit"] {
+    background-color: #004a35;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #003724;
+}
+
+.form-columna {
+    flex: 1;
+    min-width: 300px;
+}
+
+.agregar-btn-centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.imagen-curso {
+    max-width: 300px; /* Ajusta el tamaño de las imágenes */
+    height: auto;
+}
+
+/* Estilos del botón desplegable */
+button.toggle-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #004a35;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.3s;
+    margin-bottom: 20px;
+}
+
+button.toggle-btn:hover {
+    background-color: #003724;
+    transform: scale(1.05);
+}
+
+button.toggle-btn:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos del contenedor de los cursos */
+.cursos-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 0 20px;
+        }
+
+/* Estilos de cada curso */
+.curso {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 350px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.curso img {
+    width: 100%; 
+    height: 200px;
+    object-fit: cover; /* Esto asegura que la imagen cubra todo el contenedor sin distorsionarse */
+}
+
+.contenido-curso {
+    padding: 15px;
+}
+
+.contenido-curso h4 {
+    color: #004a35;
+    margin-bottom: 10px;
+}
+
+.contenido-curso p {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.modificar-btn,
+.eliminar-btn {
+    background-color: #004a35;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.eliminar-btn {
+    background-color: #e74c3c;
+}
+
+.modificar-btn:hover,
+.eliminar-btn:hover {
+    background-color: #003724;
+}
+
+.eliminar-btn:hover {
+    background-color: #c0392b;
+}
+
+.enlace-btn {
+    background-color: #004a35;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.enlace-btn:hover {
+    background-color: #003724;
+}
+
+/* Estilos del formulario de modificación */
+.formulario-modificar {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.formulario-modificar label,
+.formulario-modificar input[type="text"],
+.formulario-modificar textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}

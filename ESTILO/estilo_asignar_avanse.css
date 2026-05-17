@@ -1,0 +1,133 @@
+
+/* Reset básico */
+body, h1
+, table {
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 80px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h2:after {
+    content: '';
+    display: block;
+    width: 60%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 20%; /* Centrado respecto al h1 */
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+:focus {
+  outline: none;
+}
+
+
+
+form {
+  margin: auto;
+  width: 100%;
+  max-width: 1000px;
+  background: #F3F3F3;
+  padding: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 50px 20px;
+    margin: 10px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    width: 100%;
+    background-color: #4D92DF;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #4CAF50;
+}
+
+select {
+    height: 40px;
+}
+
+textarea {
+    width: 100%; /* Asegura que el textarea ocupe todo el ancho disponible */
+    padding: 20px; /* Espacio interno para hacerlo más grande y cómodo para escribir */
+    margin: 10px 0; /* Espacio exterior para separarlo de otros elementos */
+    display: block; /* Asegura que se muestre correctamente como un bloque */
+    border: 1px solid #ccc; /* Borde sutil */
+    border-radius: 4px; /* Bordes redondeados para una apariencia suave */
+    box-sizing: border-box; /* Asegura que padding y border no incrementen su tamaño */
+    resize: vertical; /* Permite al usuario cambiar el tamaño verticalmente */
+    min-height: 150px; /* Altura mínima para hacerlo visualmente grande desde el inicio */
+}
+
+
+/* Estilo para el editor de texto TinyMCE */
+.mce-tinymce {
+    border: 1px solid #ccc; /* Borde del editor */
+    border-radius: 5px; /* Esquinas redondeadas */
+    overflow: hidden; /* Oculta el desbordamiento del contenido */
+}
+
+/* Ajustes de estilo específicos para el contenido del editor */
+.mce-edit-area {
+    padding: 10px; /* Espaciado interno del área de edición */
+}
+
+/* Ajusta el tamaño de fuente y el color del texto dentro del editor */
+.mce-content-body {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Ajusta el tamaño del área de edición */
+.mce-edit-area iframe {
+    height: 400px; /* Altura del editor (ajusta según tus preferencias) */
+    width: 100%; /* Ancho del editor al 100% del contenedor */
+    border: none; /* Elimina el borde del área de edición */
+}

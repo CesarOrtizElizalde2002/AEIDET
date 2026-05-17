@@ -1,0 +1,15 @@
+[01-Dec-2025 07:17:32 Europe/Berlin] PHP Warning:  require_once(../MODELO/conexion.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16
+[01-Dec-2025 07:17:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../MODELO/conexion.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php:16
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16
+[01-Dec-2025 07:22:47 Europe/Berlin] PHP Warning:  require_once(../MODELO/conexion.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16
+[01-Dec-2025 07:22:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../MODELO/conexion.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php:16
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16
+[01-Dec-2025 07:27:17 Europe/Berlin] PHP Warning:  require_once(../MODELO/conexion.php): Failed to open stream: No such file or directory in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16
+[01-Dec-2025 07:27:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../MODELO/conexion.php' (include_path='C:\xampp2\php\PEAR') in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php:16
+Stack trace:
+#0 {main}
+  thrown in C:\xampp2\htdocs\cet\VISTA\biblioteca\pagina_videos.php on line 16

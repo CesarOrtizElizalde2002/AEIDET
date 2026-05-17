@@ -1,0 +1,122 @@
+
+/* Reset básico */
+body, h1, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h2:after {
+    content: '';
+    display: block;
+    width: 60%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 20%; /* Centrado respecto al h1 */
+}
+
+
+    form {
+            width: 40%;
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background-color: #fff;
+        }
+
+       
+        form input[type="text"] {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        form input[type="submit"] {
+            background-color: #3498db;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #2874a6;
+        }
+
+        /* Ajustes para la tabla */
+        table {
+            width: 55%; /* La mitad del ancho del contenedor padre (50% de la pantalla) */
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #fff;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+
+        }
+
+        th, td {
+            text-align: center; 
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #3498db;
+            color: black;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Contenedor principal con flexbox */
+        .contenido {
+            display: flex;
+            justify-content: space-between;
+        }
+
+
+
+
+td.actividad {
+    height: 310px; /* Altura máxima permitida */
+    overflow-y: auto; /* Agrega una barra de desplazamiento vertical cuando sea necesario */
+    white-space: pre-wrap; /* Conserva los saltos de línea y envuelve el texto */
+    word-wrap: break-word; /* Rompe palabras largas para evitar que desborden el contenedor */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Número de líneas que se mostrarán antes de que aparezca la barra de desplazamiento */
+    -webkit-box-orient: vertical;
+}
+
+
+ .contenido:after {
+    content: '';
+    display: block;
+    width: 100%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 0%; /* Centrado respecto al h1 */
+}
+

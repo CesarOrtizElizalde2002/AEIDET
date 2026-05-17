@@ -1,0 +1,61 @@
+/* Reset básico */
+body, h1, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+h1:after {
+    content: '';
+    display: block;
+    width: 60%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 20%; /* Centrado respecto al h1 */
+}
+
+.galeria {
+            display: flex; /* Organiza los contenedores de imagen de manera horizontal */
+            justify-content: space-around; /* Distribuye el espacio alrededor de los elementos */
+            align-items: center; /* Alinea los elementos verticalmente */
+            text-align: center;
+            margin: 50px 0;
+        }
+        .contenedor img {
+            width: 100%;
+            max-width: 270px; /* Ajusta el tamaño máximo de la imagen */
+            height: auto;
+            margin-bottom: 30px; /* Espacio entre la imagen y el botón */
+        }
+        .contenedor {
+            flex: 1; /* Distribuye el espacio igualmente entre los contenedores */
+            margin: 0 10px; /* Espacio entre los contenedores */
+        }
+        .boton a {
+            width: 100%;
+            padding: 10px;
+            background-color: #4D92DF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .boton a:hover {
+            background-color: #4CAF50;
+        }

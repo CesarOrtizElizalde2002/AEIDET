@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+:focus {
+  outline: none;
+}
+
+body {
+  background: #ffffff;
+  display: block;
+  min-height: 5vh;
+}
+
+form {
+  margin: auto;
+  width: 60%;
+  max-width: 500px;
+  background: #F3F3F3;
+  padding: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: rgba(0, 0, 0, 0.5);
+  font-family: Arial Black;
+}
+
+input {
+  display: block;
+  padding: 10px;
+  width: 100%;
+  margin: 30px 0;
+  font-size: 20px;
+}
+
+input[type="submit"] {
+  background: linear-gradient(#4D92DF, #4D92DF );
+  border: 0;
+  color: black;
+  opacity: 0.8;
+  cursor: pointer;
+   font-family: Arial;
+  border-radius: 20px;
+  margin-bottom: 0;
+}
+
+input[type="submit"]:hover {
+  opacity: 1;
+
+  
+}
+
+
+error-message {
+    color: #fff; /* Color de texto */
+    background-color: #f44336; /* Color de fondo */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 16px; /* Espaciado interno */
+    max-width: 80%; /* Ancho máximo del mensaje */
+    text-align: center; /* Alineación del texto */
+    margin: 20px auto; /* Centrado y espaciado exterior */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra para darle profundidad */
+    font-size: 16px; /* Tamaño de fuente */
+}
+
+
+
+
+
+input[type="submit"]:active {
+  transform: scale(0.95);
+
+}
+
+@media (max-width:768px) {
+  form {
+    width: 100%;
+  }
+}
+
+@media (max-width:480px) {
+  form {
+    width: 100%;
+  }
+
+}
+        /* Estilo para la ventana emergente */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.4);
+        }
+        
+        .modal-content {
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+        }
+
+        /* Estilo para el botón de aceptar */
+        .accept-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .accept-btn:hover {
+            background-color: #45a049;
+        }

@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+:focus {
+  outline: none;
+}
+
+body {
+  background: #ffffff;
+  display: block;
+  min-height: 5vh;
+}
+
+form {
+  margin: auto;
+  width: 100%;
+  max-width: 650px;
+  background: #fff;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 70%;
+    height: 3px;
+    background-color: #3498db;
+    position: absolute;
+    bottom: 0;
+    left: 15%;
+}
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  width: 100%;
+  background-color: #007bff; /* Cambio de color de fondo */
+  color: #fff;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s; /* Agregar transición suave */
+}
+
+input[type="submit"]:hover {
+  background-color: #0056b3; /* Cambio de color al pasar el mouse */
+}
+
+/* Estilo para la etiqueta de la imagen */
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* Estilo para el mensaje de error */
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+input[type="file"] {
+  /* Mantenemos las propiedades existentes */
+  width: 100%;
+  padding: 30px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  /* Nuevos estilos */
+  background-color: #f0f0f0; /* Color de fondo */
+  color: #333; /* Color de texto */
+  font-size: 18px; /* Tamaño de fuente */
+  cursor: pointer; /* Cambio de cursor al pasar por encima */
+  transition: background-color 0.3s, color 0.3s; /* Transiciones suaves */
+}
+
+/* Estilo al pasar el mouse */
+input[type="file"]:hover {
+  background-color: #e0e0e0; /* Color de fondo al pasar el mouse */
+  color: #111; /* Color de texto al pasar el mouse */
+}
+
+/* Estilo al hacer clic */
+input[type="file"]:active {
+  background-color: #ccc; /* Color de fondo al hacer clic */
+  color: #000; /* Color de texto al hacer clic */
+}
+

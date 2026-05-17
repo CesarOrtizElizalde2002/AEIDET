@@ -1,0 +1,186 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #611232;
+}
+
+h2 {
+    color: #611232;
+    margin-bottom: 20px;
+}
+
+/* Estilos del formulario */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+textarea {
+    width: calc(100% - 22px); /* Ajustar para el padding */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.12);
+    background-color: #fff;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px; /* Altura mínima para el textarea */
+}
+
+input[type="submit"] {
+    background-color: #611232;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #4a0e27;
+}
+
+/* Buscador */
+        #buscarLibro {
+            width: 80%;
+            padding: 10px;
+            margin: 20px auto;
+            display: block;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+/* Lista vertical para administración */
+.libros-list {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column; /* Vertical */
+    gap: 15px; /* Espacio entre libros */
+    width: 80%;
+    margin: 20px auto;
+}
+
+.libro {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: row; /* Para alinear info + botones */
+    align-items: center;
+    justify-content: space-between;
+}
+
+.libro-info {
+    flex: 1;
+    margin-right: 20px;
+}
+
+.libro h3 {
+    color: #611232;
+    margin: 0 0 5px 0;
+}
+
+.libro p {
+    margin: 0;
+    color: #555;
+}
+
+.libro-actions {
+    display: flex;            /* Activar flexbox */
+    justify-content: center;  /* Centrar horizontalmente */
+    align-items: center;      /* Centrar verticalmente */
+    gap: 10px;                /* Espacio entre botones */
+    margin-top: 10px;
+    flex-wrap: wrap;          /* Que los botones bajen si no caben */
+}
+
+.ver-btn,
+.btn-modificar,
+.btn-eliminar {
+    display: inline-block;
+    background-color: #611232;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+.btn-eliminar {
+    background-color: #e74c3c;
+}
+
+.ver-btn:hover,
+.btn-modificar:hover,
+.btn-eliminar:hover {
+    background-color: #4a0e27;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+    .libro {
+        width: calc(50% - 20px); /* Dos columnas en tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .libro {
+        width: 100%; /* Una columna en dispositivos móviles */
+    }
+}
+
+/* Estilos del botón desplegable */
+button.toggle-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #611232;
+    color: white;
+    border: none;
+    border-radius: 50px; /* Bordes ovalados */
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.3s;
+    margin-bottom: 20px; /* Espacio inferior */
+}
+
+button.toggle-btn:hover {
+    background-color: #4a0e27;
+    transform: scale(1.05); /* Pequeño aumento al pasar el mouse */
+}
+
+button.toggle-btn:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); /* Sombra al enfocar */
+}

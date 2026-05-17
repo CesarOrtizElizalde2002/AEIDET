@@ -1,0 +1,102 @@
+/* ============================
+   Barra principal
+   ============================ */
+.navbar {
+  display: flex !important;
+  align-items: center !important;     /* centra verticalmente todo */
+  justify-content: space-between !important;
+  min-height: 50px !important;
+  padding: 0 20px !important;
+  font-size: 15px !important;
+}
+
+/* Contenedor del logo */
+.navbar-header {
+  display: flex !important;
+  align-items: center !important;     /* centra verticalmente el logo */
+  margin: 0 !important;
+}
+
+/* Logo / institución */
+.navbar-brand {
+  font-weight: bold !important;
+  font-size: 16px !important;
+  padding: 0 15px !important;
+  height: 50px !important;
+  display: flex !important;
+  align-items: center !important;     /* centra verticalmente el texto */
+}
+
+/* Links */
+.navbar-nav {
+  display: flex !important;
+  align-items: center !important;     /* centra verticalmente los enlaces */
+  gap: 10px !important;
+  margin: 0 !important;
+}
+
+.navbar-nav > li > a {
+  padding: 0 15px !important;
+  height: 50px !important;
+  display: flex !important;
+  align-items: center !important;     /* centra verticalmente el texto */
+  color: #fff !important;
+}
+
+
+
+/* Texto usuario */
+.navbar-text {
+  margin: 0 !important;
+  padding: 0 15px !important;
+  font-size: 14px !important;
+  height: 50px !important;
+  display: flex !important;
+  align-items: center !important;
+  color: #fff !important;
+}
+
+/* Botón de logout */
+.logout-btn {
+  padding: 0 15px !important;
+  height: 50px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Menú desplegable */
+.dropdown-menu {
+  font-size: 14px !important;
+  min-width: 200px !important;
+}
+
+.dropdown-menu > li > a {
+  padding: 10px 15px !important;
+}
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .navbar-nav {
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+
+  .navbar-nav > li > a {
+    padding: 15px !important;
+    text-align: left !important;
+    height: auto !important;
+  }
+
+  .navbar-brand {
+    padding: 15px !important;
+    font-size: 18px !important;
+    height: auto !important;
+  }
+}

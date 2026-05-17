@@ -1,0 +1,104 @@
+/* Reset básico */
+body, h2, {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h1:after {
+    content: '';
+    display: block;
+    width: 80%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 10%; /* Centrado respecto al h1 */
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h2:after {
+    content: '';
+    display: block;
+    width: 60%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 20%; /* Centrado respecto al h1 */
+}
+
+
+
+.contenido-centrado {
+    text-align: center;
+    background: #e6e3e3;
+    border: 5px solid #393C3E; /* Ajusta el grosor de la franja según necesites */
+    color: black;
+    padding: 20px; /* Espacio interior para no pegar el texto a los bordes */
+    margin: 20px auto; /* Centra el div en la página con un margen superior e inferior */
+    max-width: 80%; /* Máximo ancho del div para no ocupar todo el ancho de la página */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra suave para dar profundidad */
+    border-radius: 10px; /* Bordes redondeados para suavizar el aspecto */
+}
+
+.contenido-centrado a {
+    color: #007BFF; /* Color del enlace para hacerlo más notorio */
+    text-decoration: none; /* Elimina el subrayado del enlace */
+}
+
+.contenido-centrado a:hover {
+    text-decoration: underline; /* Añade un subrayado al pasar el mouse para indicar que es clickeable */
+}
+
+    .contenido-centrado {
+        text-align: center;
+        background: #e6e3e3;
+        border: 5px solid #393C3E; /* Ajusta el grosor de la franja según necesites */
+        color: black;
+    }
+.contenido {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* O 'center' si prefieres que estén verticalmente centrados */
+    padding: 20px;
+    margin-top: 20px; /* Ajusta según necesites */
+}
+
+.imagen-lateral {
+    flex: 1;
+    max-width: 50%; /* O ajusta según la proporción deseada */
+}
+
+.imagen-lateral img {
+    width: 100%;
+    height: auto;
+}
+
+.texto {
+    flex: 2;
+    padding-left: 40px; /* Espacio entre la imagen y el texto */
+}
+

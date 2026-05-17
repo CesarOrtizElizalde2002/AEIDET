@@ -1,0 +1,80 @@
+/* Reset de estilos */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilos generales */
+.contenedor-proyecto {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+
+.detalle-proyecto {
+    margin-bottom: 15px;
+}
+
+.detalle-proyecto strong {
+    font-weight: bold;
+}
+
+.valor-detalle-proyecto {
+    margin-left: 10px;
+}
+
+/* Estilos para textos */
+p, span {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Botones */
+.btn-pequeno {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-modificar {
+    background-color: #007bff;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+}
+
+.btn-cargar-imagen {
+    background-color: #28a745;
+}
+
+.btn-pequeno:hover {
+    opacity: 0.8;
+}

@@ -1,0 +1,124 @@
+/* Reset básico */
+body, h2, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h2:after {
+    content: '';
+    display: block;
+    width: 80%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 10%; /* Centrado respecto al h1 */
+}
+
+.contenedor-proyectos {
+    display: flex;
+    flex-wrap: wrap; /* Permite que los elementos se pasen al siguiente renglón si no hay suficiente espacio */
+    justify-content: center; /* Centra los elementos en el contenedor */
+    gap: 10px; /* Espacio entre los proyectos */
+}
+
+.proyecto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 357px; /* O ajusta según el ancho deseado, pero asegúrate de que haya suficiente espacio */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.detalle-proyecto, .boton-proyecto {
+    border-top: 1px solid #ddd; /* Añade una línea divisoria */
+    padding-top: 10px; /* Espacio por encima del texto o botón para no pegarse a la línea */
+}
+
+.detalle-proyecto:first-child, .imagen-proyecto + .detalle-proyecto {
+    border-top: none; /* Elimina la línea divisoria para el primer detalle-proyecto que sigue a la imagen */
+}
+
+.imagen-proyecto img {
+    width: 357px; /* Establece un ancho fijo para todas las imágenes */
+    height: auto; /* Altura automática para mantener la proporción */
+    border-radius: 5px;
+}
+
+.boton-proyecto {
+    align-self: center;
+    padding: 10px 20px;
+    background-color: #4D92DF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px; /* Asegura un poco de espacio por encima del botón */
+}
+
+.boton-proyecto:hover {
+    background-color: #4CAF50;
+}
+
+.detalle-proyecto {
+    display: flex;
+    flex-direction: column;
+}
+
+.valor-detalle-proyecto {
+    padding-top: 7px; /* Ajusta el espacio superior según necesites */
+}
+
+
+.btn-pequeno {
+    font-size: 20px; /* Ajusta el tamaño de la letra si es necesario */
+    padding: 4px 12px; /* Ajusta el relleno para hacer el botón más pequeño */
+    border-radius: 10px; /* Ajusta el radio del borde para redondear las esquinas */
+    text-decoration: none; /* Elimina el subrayado del texto */
+    color: black; /* Color del texto */
+    margin-right: 15px;
+    display: inline-block;
+    text-align: center;
+
+}
+.detalle-proyectoo {
+    text-align: center; /* Centra los contenidos inline o inline-block */
+}
+
+.btn-eliminar {
+    border: 2px solid red; /* Contorno rojo */
+    background-color: transparent; /* Fondo transparente */
+}
+
+.btn-modificar {
+    border: 2px solid #8B4513; /* Contorno color marrón (café) */
+    background-color: transparent;
+}
+
+.btn-cargar-imagen {
+    border: 2px solid blue; /* Contorno azul */
+    background-color: transparent;
+}
+
+/* Puedes añadir :hover a cada clase para cambiar la apariencia cuando el mouse esté encima */
+.btn-eliminar:hover,
+.btn-modificar:hover,
+.btn-cargar-imagen:hover {
+    opacity: 0.7; /* Hace el botón ligeramente transparente 

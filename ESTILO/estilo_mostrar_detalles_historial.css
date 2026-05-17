@@ -1,0 +1,100 @@
+/* Reset básico */
+body, h1, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #8c1428; /* Cambio de color a un tono más oscuro */
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    font-size: 36px; /* Aumento del tamaño de fuente para mayor impacto */
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 30%; /* Cambio del ancho de la línea */
+    height: 4px; /* Aumento de la altura de la línea */
+    background-color: #0a0a0a; /* Cambio de color a un tono azul más suave */
+    position: absolute;
+    bottom: -15px; /* Movido ligeramente hacia arriba para un mejor alineamiento */
+    left: 35%; /* Ajustado para centrar mejor la línea */
+}
+
+.contenedor-proyecto {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.proyecto {
+    margin-top: 20px;
+}
+
+.detalle-proyecto {
+    margin-bottom: 15px;
+}
+
+.detalle-proyecto strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.valor-detalle-proyecto {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.btn-pequeno {
+    font-size: 20px; /* Ajusta el tamaño de la letra si es necesario */
+    padding: 4px 12px; /* Ajusta el relleno para hacer el botón más pequeño */
+    border-radius: 10px; /* Ajusta el radio del borde para redondear las esquinas */
+    text-decoration: none; /* Elimina el subrayado del texto */
+    color: black; /* Color del texto */
+    margin-right: 15px;
+     display: inline-block;
+    text-align: center;
+
+}
+.detalle-proyectoo {
+    text-align: center; /* Centra los contenidos inline o inline-block */
+}
+
+.btn-eliminar {
+    border: 5px solid red; /* Contorno rojo */
+    background-color: transparent; /* Fondo transparente */
+}
+
+.btn-modificar {
+    border: 2px solid #8B4513; /* Contorno color marrón (café) */
+    background-color: transparent;
+}
+
+.btn-cargar-imagen {
+    border: 2px solid blue; /* Contorno azul */
+    background-color: transparent;
+}
+
+/* Puedes añadir :hover a cada clase para cambiar la apariencia cuando el mouse esté encima */
+.btn-eliminar:hover,
+.btn-modificar:hover,
+.btn-cargar-imagen:hover {
+    opacity: 0.7; /* Hace el botón ligeramente transparente */
+}
+
+
+

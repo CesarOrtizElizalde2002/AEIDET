@@ -1,0 +1,110 @@
+
+/* Reset básico */
+body, h2, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h2:after {
+    content: '';
+    display: block;
+    width: 80%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #3498db; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 10%; /* Centrado respecto al h1 */
+}
+/* Añade el nuevo estilo para los botones */
+.botonBloque {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    margin-right: 10px;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white; /* Borde blanco para resaltar el botón */
+}
+
+.botonesHorizontal {
+    margin-bottom: 10px;
+}
+
+/* Modifica el estilo de los botones desplegables */
+.botonDesplegable {
+    background-color: #cfcccc;
+    color: black;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+}
+
+/* Modifica el estilo de la barra divisora */
+.botonDesplegable:after {
+    content: '\002B';
+    color: white;
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+}
+
+/* Modifica el estilo de los botones desplegables activos */
+.botonDesplegable.active:after {
+    content: "\2212";
+}
+
+/* Modifica el estilo del contenido desplegable */
+.contenidoDesplegable {
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    background-color: #f1f1f1;
+}
+
+/* Modifica el estilo de la tabla */
+table {
+    width: 100%; /* Cambia al 100% para ocupar todo el ancho */
+    border-collapse: collapse;
+    margin: 20px 0; /* Modifica el margen para mantener el espacio superior */
+    background-color: #fff;
+    text-align: center;
+}
+
+/* Añade color de fondo a las filas pares */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Modifica el estilo de las celdas en general */
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Modifica el estilo de los encabezados */
+th {
+    background-color: #3498db;
+    color: black;
+    text-align: center;
+}

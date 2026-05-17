@@ -1,0 +1,138 @@
+/* Reset básico */
+body, h1, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #bc955c;
+    text-align: center;
+    margin-bottom: 50px; /* Espacio debajo del h1 para la raya */
+    padding-bottom: 10px; /* Espacio antes de la raya */
+    position: relative; /* Necesario para la posición absoluta del pseudo-elemento */
+}
+
+/* Raya divisora debajo del h1 */
+h1:after {
+    content: '';
+    display: block;
+    width: 60%; /* Controla el ancho de la raya */
+    height: 3px; /* Controla el grosor de la raya */
+    background-color: #bc955c; /* Elige el color de la raya */
+    position: absolute;
+    bottom: 0; /* Posición respecto al fondo del h1 */
+    left: 20%; /* Centrado respecto al h1 */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px;
+    border: 1px solid #ddd; /* Bordes suaves */
+}
+
+th {
+    background-color: #bc955c; /*Color cremita de la DGETI*/
+    color: black;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+button {
+    cursor: pointer;
+    padding: 5px 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2874a6;
+}
+/* Barra de búsqueda */
+.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;              /* espacio entre input y select */
+    margin-bottom: 25px;    /* separación respecto a la tabla */
+}
+
+/* Input de búsqueda */
+.search-bar input[type="text"] {
+    padding: 10px;
+    width: 300px;           /* ancho fijo para el input */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.search-bar input[type="text"]:focus {
+    border-color: #3498db;  /* azul al enfocar */
+    outline: none;
+}
+
+/* Select de roles */
+.search-bar select {
+    padding: 10px;
+    width: 200px;           /* ancho fijo para el select */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.search-bar select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+
+
+/* Centrar los botones en la pantalla */
+.contenedor-botones {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px; /* Espacio entre los botones */
+  position: absolute;
+  top: 39%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Estilo para los botones */
+.boton a {
+  width: 100%;
+  padding: 10px;
+  background-color: #4D92DF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center; /* Asegura que el texto esté centrado */
+}
+
+.boton a:hover {
+  background-color: #4CAF50;
+}

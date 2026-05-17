@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 80%;
+    height: 3px;
+    background-color: #3498db;
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+}
+
+.contenedor-proyectos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.proyecto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.imagen-proyecto img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.detalle-proyecto {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.detalle-proyecto:first-child {
+    border-top: none;
+}
+
+.valor-detalle-proyecto {
+    padding-top: 7px;
+}
+
+.btn-pequeno {
+    font-size: 16px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+}
+
+.btn-eliminar {
+    border: 2px solid red;
+    background-color: #fff;
+    color: red;
+}
+
+.btn-modificar {
+    border: 2px solid #8B4513;
+    background-color: #fff;
+    color: #8B4513;
+}
+
+.btn-cargar-imagen {
+    border: 2px solid blue;
+    background-color: #fff;
+    color: blue;
+}
+
+.btn-pequeno:hover {
+    opacity: 0.7;
+}

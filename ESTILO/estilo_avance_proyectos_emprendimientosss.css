@@ -1,0 +1,287 @@
+/* Reset básico */
+body, h2, table {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 80%;
+    height: 3px;
+    background-color: #3498db;
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+}
+
+.botonBloque {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    margin-right: 10px;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white;
+    border-radius: 10px; /* Bordes redondos */
+}
+
+.botonesHorizontal {
+    margin-bottom: 10px;
+}
+
+.botonDesplegable {
+    background-color: #cfcccc;
+    color: black;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    transition: 0.4s;
+    border-radius: 20px; /* Bordes redondos */
+}
+
+.botonDesplegable:after {
+    content: '\002B';
+    color: white;
+    font-weight: bold;
+    float: right;
+    margin-left: 5px;
+}
+
+.botonDesplegable.active:after {
+    content: "\2212";
+}
+
+.contenidoDesplegable {
+    padding: 0 5px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    background-color: #f1f1f1;
+    border-radius: 20px; /* Bordes redondos */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #3498db;
+    color: black;
+    text-align: center;
+}
+
+textarea {
+    width: 80%; /* Ajusta el tamaño horizontal */
+    padding: 20px; /* Ajusta el padding según sea necesario */
+    margin: 20px 0; /* Ajusta el espacio vertical */
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-sizing: border-box;
+    resize: vertical;
+    height: 500px; /* Ajusta la altura según sea necesario */
+}
+
+/* Estilo para el editor de texto SimpleMDE */
+.mde-container {
+    border: 1px solid #ccc;
+    border-radius: 20px; /* Bordes redondos */
+    overflow: hidden;
+}
+
+.mde-editor {
+    height: 400px;
+    width: 100%;
+    border: none;
+}
+
+/* Agrega la regla para el contenido activo del desplegable */
+.contenidoDesplegable.activo {
+    max-height: 2100px; /* Otra forma de manejar la altura, ajusta según sea necesario */
+}
+
+input[type="submit"] {
+    background-color: #3498db; /* Color azul */
+    color: #fff; /* Texto blanco */
+    padding: 10px; /* Aumenta el padding para hacerlo más grande */
+    width: 20%; /* Ajusta el ancho al 20% */
+    display: block;
+    margin: 0 auto; /* Centra el botón */
+    border: none;
+    border-radius: 20px; /* Bordes redondos */
+    font-size: 18px; /* Tamaño del texto */
+}
+
+#actividad {
+    width: 30%; /* Ajusta el tamaño horizontal */
+    padding: 20px;
+    margin: 20px 0; /* Ajusta el margen vertical según sea necesario */
+    display: block;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    box-sizing: border-box;
+    resize: vertical;
+    min-height: 800px; /* Ajusta la altura mínima según sea necesario */
+}
+
+/* Establece el contenedor flex para el formulario de calificación */
+.formularioCalificacion form {
+    display: flex;
+    justify-content: space-between; /* Distribuye los elementos de manera uniforme */
+}
+
+/* Ajusta el tamaño de los campos de texto */
+.formularioCalificacion input[type="text"] {
+    width: 49%; /* Divide el espacio disponible entre los campos de texto */
+    padding: 30px; /* Aumenta el padding para hacerlos más grandes */
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+/* Ajusta el tamaño del botón */
+.formularioCalificacion input[type="submit"] {
+    width: 20%; /* El mismo tamaño que el textarea */
+    padding: 10px; /* Aumenta el padding para hacerlo más grande */
+    border-radius: 15px;
+}
+
+/* Agrega este bloque de estilos al final de tu archivo CSS existente */
+
+.botonBloque {
+    background-color: grey; /* Color de fondo predeterminado */
+    color: white;
+    padding: 10px 15px;
+    margin-right: 10px;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid white;
+    border-radius: 10px; /* Bordes redondos */
+}
+
+.botonBloque.seleccionado {
+    background-color: blue; /* Color de fondo cuando está seleccionado */
+}
+
+/* Estilo para el botón de calificación con contenido */
+#botonCalificacion.con-contenido {
+    background-color: green; /* Cambia el color del botón cuando tiene contenido */
+}
+
+/* Estilo para la sección de calificación, comentarios y fecha */
+#calificacionProyecto,
+#comentariosProyecto,
+#fechaCalificacionProyecto {
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+/* Agrega negrita a las etiquetas de calificación, comentarios y fecha */
+#calificacionProyecto::before,
+#comentariosProyecto::before,
+#fechaCalificacionProyecto::before {
+    content: attr(data-label);
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+#calificacionProyecto {
+    color: #3498db; /* Color azul para la calificación */
+}
+
+#comentariosProyecto {
+    color: #333; /* Color negro para los comentarios */
+}
+
+#fechaCalificacionProyecto {
+    color: #666; /* Color gris para la fecha */
+    margin-bottom: -1px; /* Ajuste para compensar el borde inferior */
+}
+
+.contenedorBloques {
+    width: 100%; /* Ancho completo del contenedor */
+    overflow-x: auto; /* Barra de desplazamiento horizontal */
+    white-space: nowrap; /* Evitar el retorno de línea */
+    display: flex; /* Usaremos flexbox para controlar el espaciado entre los botones */
+}
+
+.botonBloque {
+    flex: 0 0 auto; /* Ajuste para evitar que los botones se estiren */
+}
+
+.conCalificacion {
+    /* Estilos para el botón con calificación */
+    background-color: green;
+    /* Agrega aquí cualquier otro estilo que desees */
+}
+
+.botonBloque.con-contenido {
+    background-color: red; /* Cambia el color del botón cuando tiene contenido */
+    /* Agrega cualquier otro estilo adicional aquí */
+}
+
+/* Estilo general para el contenedor de la bitácora */
+.form-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* Columna para el área de texto y columnas para controles */
+.left-column, .right-column {
+    flex: 1;
+    padding: 10px;
+}
+
+/* Estilo para asegurar que las columnas no estén demasiado juntas */
+.left-column {
+    margin-right: 20px;
+}
+
+/* Controles de tiempo y botón en la columna derecha */
+.time-controls, .file-upload, button {
+    margin-bottom: 10px;
+}
+

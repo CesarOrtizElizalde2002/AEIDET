@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 90px; /* Margen alrededor del cuerpo */
+    
+}
+
+h2 {
+    color: #004a35;
+    text-align: center;
+}
+
+h3 {
+    color: #004a35;
+}
+
+.enlaces {
+    margin-bottom: 20px;
+}
+
+.enlaces ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:  center;
+}
+
+.enlaces ul li {
+    width: calc(28% - 20px); /* Ancho ajustado */
+    margin-right: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #bfc7c8;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 20px; /* Margen inferior entre los bloques */
+}
+.enlaces ul li.enlace-azul {
+    background-color: #0392d0; /* Cambio de color a azul */
+    margin: 10px; /* Margen alrededor de los bloques azules */
+}
+.enlaces ul li:hover {
+    transform: scale(1.1); /* Efecto de zoom al pasar el mouse */
+}
+
+.enlaces ul li.clicked {
+    transform: scale(1.3); /* Efecto de aumento al hacer clic */
+}
+
+.enlaces ul li .modificar-btn {
+    background-color: #0392d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.enlaces ul li .modificar-btn:hover {
+    background-color: #01c6fc6c;
+}
+
+.enlaces ul li .eliminar-btn {
+    background-color: #ff0000d1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.enlaces ul li .imagen-curso {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.enlaces ul li .contenido-curso {
+    flex-grow: 1;
+}
+
+.enlaces ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.enlaces ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Ajustes adicionales para los botones */
+.enlaces ul li .botones {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: auto;
+}
+
+.enlaces ul li .botones .modificar-btn,
+.enlaces ul li .botones .eliminar-btn {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Añadir estilo para las imágenes con tamaño fijo */
+.fixed-size-img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Estilo para el botón "Elegir archivo" */
+.enlaces form input[type="file"] {
+    margin-top: 5px;
+    padding: 10px 30px;
+    background-color: #0392d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.enlaces form input[type="file"]:hover {
+    background-color: #01c6fc6c;
+}
+
+/* Estilo para el botón "Agregar" */
+.enlaces form .agregar-btn input[type="submit"] {
+    background-color: #0392d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.enlaces form .agregar-btn input[type="submit"]:hover {
+    background-color: #01c6fc6c;
+}
+
+/* Botón de enlace */
+.enlace-btn {
+    display: block;
+    text-align: center;
+    margin-top: auto;
+    background-color: #0392d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 310px;
+    height: 50px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.enlace-btn:hover {
+    background-color: #0caabb;
+}

@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    background-color: #f8f9fa;
+}
+
+h2 {
+    color: #250ba3;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+h2:after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 5px;
+    background-color: #050505;
+    margin: 20px auto;
+    bottom: -9px;
+}
+
+
+
+.contenedor-proyectos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+
+
+.imagen-proyecto img {
+    display: block; /* Asegura que la imagen se comporte como un bloque */
+    margin: 0 auto; /* Centra horizontalmente */
+    width: 315px; /* Ancho fijo para todas las imágenes */
+    height: 280px; /* Altura fija para todas las imágenes */
+    border-radius: 10px;
+    object-fit: cover; /* Ajusta la imagen dentro del contenedor manteniendo su relación de aspecto */
+     /* Centra verticalmente */
+}
+.proyecto {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 370px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center; /* Centra horizontalmente */
+    text-align: center; /* Centra el texto dentro del proyecto */
+}
+
+.detalle-proyecto {
+    border-top: 1px solid #ddd;
+    padding: 20px;
+    width: 100%; /* Asegura que el ancho del detalle sea el mismo que el del proyecto */
+}
+
+
+
+.detalle-proyecto:first-child {
+    border-top: none;
+}
+
+.valor-detalle-proyecto {
+    font-size: 16px;
+    color: #555;
+    margin-top: 10px;
+}
+
+
+
+.btn-pequeno {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-cargar-imagen {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.btn-pequeno:hover {
+    background-color: rgba(0, 123, 255, 0.8);
+}

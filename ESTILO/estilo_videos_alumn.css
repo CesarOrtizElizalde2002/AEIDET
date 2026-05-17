@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #004a35;
+}
+
+h1 {
+    font-size: 36px;
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.busqueda-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.busqueda-input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.libros-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 0 20px;
+}
+
+.libro {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    max-width: 300px; /* Cambia el valor según tu preferencia */
+    width: 100%; /* Ajusta el ancho al 100% */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.libro:hover {
+    transform: scale(1.05);
+}
+
+.libro h3 {
+    color: #004a35;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.libro p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.ver-btn {
+    display: inline-block;
+    background-color: #7fdbff;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.ver-btn:hover {
+    background-color: #6fc4e5;
+    transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+    .libro {
+        width: calc(50% - 40px);
+    }
+}
+
+@media (max-width: 480px) {
+    .libro {
+        width: calc(100% - 40px);
+    }
+
+    .busqueda-input {
+        width: 90%;
+    }
+}
